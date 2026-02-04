@@ -1,0 +1,24 @@
+body{
+    margin-left: 20px;
+}
+
+.cont-1{
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.row{
+    background-color: rgb(212, 210, 210);
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.col{
+    border: solid 1px black;
+    padding: 10px;
+    text-align: center;
+}
+
+h1{
+    padding: 20px;
+}
